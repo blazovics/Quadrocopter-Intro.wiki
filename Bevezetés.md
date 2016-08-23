@@ -1,5 +1,4 @@
-#Bevezetés#
-avagy mire is számíthaszt, ha a BME AUT Quadrocopter csapatába akarsz tartozni
+### avagy mire is számíthaszt, ha a BME AUT Quadrocopter csapatába akarsz tartozni ### 
 
 A tanszéki quadrocopter fejlesztés immár több sikeres prototípust tudhat maga mögött. A fejlesztés ugyanakkor nem állt le, mindig szeretnénk jobbat, gyorsabbat, erősebbet fejleszteni. Ebbe a munkába lehet becsatlakozni.
 
