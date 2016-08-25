@@ -5,3 +5,7 @@
 - Javítsd ki a hibákat
 - Fordítsd le és futtasd a kódot, hogy a "Sikeres futtatas" szöveget írja ki
 - Készíts egy saját branch-et, amiben a javított kód van, majd push-old fel ide.
+
+Segítség a git-hez:
+- [Magyar leírás](http://math.bme.hu/~balazs/git/miagit.html)
+- Rövid [tutorial](https://try.github.io/levels/1/challenges/1)
